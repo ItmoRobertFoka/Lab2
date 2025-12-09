@@ -4,7 +4,7 @@ import ru.ifmo.se.pokemon.*;
 public class IceBeam extends SpecialMove {
     private boolean isFreezed = false;
     public IceBeam(){
-        super(Type.ICE,90,100);
+        super(Type.ICE,80,100);
     }
     @Override
     protected void applyOppEffects(Pokemon p){

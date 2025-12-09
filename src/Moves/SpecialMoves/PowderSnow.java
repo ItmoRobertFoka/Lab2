@@ -3,7 +3,7 @@ import ru.ifmo.se.pokemon.*;
 public class PowderSnow extends SpecialMove{
     private boolean isFreezed = false;
     public PowderSnow(){
-        super(Type.ICE,40,100);
+        super(Type.ICE,60,100);
     }
     @Override
     protected void applyOppEffects(Pokemon p){

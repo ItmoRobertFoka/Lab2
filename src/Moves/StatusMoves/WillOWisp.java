@@ -12,6 +12,6 @@ public class WillOWisp extends StatusMove{
         }
     }
     protected String describe(){
-        return "Использует атаку Will-O-Wisp: цель горит? " + isBurn;
+        return "Использует атаку Will-O-Wisp: цель горит?  " + isBurn;
     }
 }
